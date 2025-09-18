@@ -1,0 +1,53 @@
+in, h1, h2, p, input, label,button {
+    margin: 2rem;
+    padding: 2rem;
+}
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 1.6;
+    background: #f5f7fa;
+    color:#333;
+
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    text-align:center;
+    padding:1rem 0;
+    background:#fff;
+}
+main{
+    padding:2rem;
+    text-align:center;
+}
+footer{
+    text-align: center;
+    padding:1.5rem 0;
+    margin-top:3rem;
+    font-size:0.9rem;
+    color:#888;
+    border-top:1px solid #ddd;
+    background:#fff;
+}
+.signup , .signin{
+    max-width:300px;
+    margin-bottom:5px;
+
+}
+input{
+    max-width:1200px;
+    margin:2rem auto;
+    padding:0 1rem;
+}
+button{
+    display:inline-black;
+    padding:8px 20px;
+    background-color:#333;
+    color:#fff;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+}
+button :hover{
+    background-color:#555;
+}

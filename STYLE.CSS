@@ -1,0 +1,56 @@
+body{
+    background-color: bisque;
+    border-radius:3px gray;
+}
+.fir{
+    height: 200px;
+    width:223px;
+    margin:auto;
+    text-align: center;
+    display:flex;
+    margin-bottom: 30px;
+    border-radius: 50px;
+}    
+.sign-in{
+    height: 51px;
+    width:153px;
+    margin:auto;
+    border-radius: 72px;
+    box-shadow: 3px brown;
+    border: 3px solid black;
+    align-items: center;
+    background-color: rgb(150, 132, 132);
+    font-size: 17px;
+    color:blue;
+    margin-right: 30px;
+}
+.sign-up{
+    height: 51px;
+    width:153px;
+    margin:50px;
+    border: 3px solid black;
+    text-align: center;
+    border-radius: 72px;
+    color: blue;
+    background-color: rgb(150, 132, 132);
+    font-size: 17px;
+    margin: auto;
+}
+.start{
+    text-align: center;
+}
+.r{
+    height:400px;
+    width:605px;
+    margin-top: 50px;
+}
+
+
+
+
+
+    
+   
+    
+
+
